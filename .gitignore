@@ -1,0 +1,16 @@
+# Backups from omarchy refresh / manual edits
+*.bak
+*.bak.*
+*~
+*.swp
+
+# tmux plugins managed by TPM (reinstall with prefix + I)
+tmux/.config/tmux/plugins/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local-only overrides (uncomment if you start using them)
+# zsh/.zshrc.local
+# nvim/.config/nvim/lua/local/
